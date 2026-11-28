@@ -1,0 +1,145 @@
+zone_code,zone,year,captures
+4,Upper Harbour,2010,78
+4,Upper Harbour,2011,62
+4,Upper Harbour,2012,74
+4,Upper Harbour,2013,59
+4,Upper Harbour,2014,96
+4,Upper Harbour,2015,76
+4,Upper Harbour,2016,68
+4,Upper Harbour,2017,153
+4,Upper Harbour,2018,90
+4,Upper Harbour,2019,51
+4,Upper Harbour,2020,62
+4,Upper Harbour,2021,83
+4,Upper Harbour,2022,77
+4,Upper Harbour,2023,75
+4,Upper Harbour,2024,62
+4,Upper Harbour,2025,52
+3,Lower Harbour,2010,48
+3,Lower Harbour,2011,49
+3,Lower Harbour,2012,37
+3,Lower Harbour,2013,25
+3,Lower Harbour,2014,41
+3,Lower Harbour,2015,36
+3,Lower Harbour,2016,37
+3,Lower Harbour,2017,57
+3,Lower Harbour,2018,53
+3,Lower Harbour,2019,38
+3,Lower Harbour,2020,35
+3,Lower Harbour,2021,46
+3,Lower Harbour,2022,40
+3,Lower Harbour,2023,39
+3,Lower Harbour,2024,31
+3,Lower Harbour,2025,36
+6,Shoal Bay,2010,62
+6,Shoal Bay,2011,75
+6,Shoal Bay,2012,79
+6,Shoal Bay,2013,61
+6,Shoal Bay,2014,69
+6,Shoal Bay,2015,69
+6,Shoal Bay,2016,57
+6,Shoal Bay,2017,86
+6,Shoal Bay,2018,93
+6,Shoal Bay,2019,61
+6,Shoal Bay,2020,68
+6,Shoal Bay,2021,60
+6,Shoal Bay,2022,65
+6,Shoal Bay,2023,56
+6,Shoal Bay,2024,55
+6,Shoal Bay,2025,53
+1,Darwin Management Zone,2010,62
+1,Darwin Management Zone,2011,55
+1,Darwin Management Zone,2012,77
+1,Darwin Management Zone,2013,51
+1,Darwin Management Zone,2014,39
+1,Darwin Management Zone,2015,69
+1,Darwin Management Zone,2016,49
+1,Darwin Management Zone,2017,51
+1,Darwin Management Zone,2018,82
+1,Darwin Management Zone,2019,49
+1,Darwin Management Zone,2020,49
+1,Darwin Management Zone,2021,73
+1,Darwin Management Zone,2022,56
+1,Darwin Management Zone,2023,67
+1,Darwin Management Zone,2024,72
+1,Darwin Management Zone,2025,65
+5,Litchfield,2010,3
+5,Litchfield,2011,4
+5,Litchfield,2012,2
+5,Litchfield,2013,1
+5,Litchfield,2014,4
+5,Litchfield,2015,2
+5,Litchfield,2016,1
+5,Litchfield,2017,2
+5,Litchfield,2018,5
+5,Litchfield,2019,2
+5,Litchfield,2020,4
+5,Litchfield,2021,4
+5,Litchfield,2022,0
+5,Litchfield,2023,7
+5,Litchfield,2024,22
+5,Litchfield,2025,15
+2,Katherine Zone,2010,4
+2,Katherine Zone,2011,4
+2,Katherine Zone,2012,3
+2,Katherine Zone,2013,4
+2,Katherine Zone,2014,2
+2,Katherine Zone,2015,1
+2,Katherine Zone,2016,4
+2,Katherine Zone,2017,9
+2,Katherine Zone,2018,11
+2,Katherine Zone,2019,1
+2,Katherine Zone,2020,4
+2,Katherine Zone,2021,4
+2,Katherine Zone,2022,5
+2,Katherine Zone,2023,3
+2,Katherine Zone,2024,4
+2,Katherine Zone,2025,1
+8,Borroloola,2010,10
+8,Borroloola,2011,2
+8,Borroloola,2012,3
+8,Borroloola,2013,7
+8,Borroloola,2014,3
+8,Borroloola,2015,24
+8,Borroloola,2016,5
+8,Borroloola,2017,6
+8,Borroloola,2018,5
+8,Borroloola,2019,7
+8,Borroloola,2020,3
+8,Borroloola,2021,7
+8,Borroloola,2022,1
+8,Borroloola,2023,1
+8,Borroloola,2024,1
+8,Borroloola,2025,1
+9,Nhulunbuy,2010,7
+9,Nhulunbuy,2011,0
+9,Nhulunbuy,2012,4
+9,Nhulunbuy,2013,2
+9,Nhulunbuy,2014,4
+9,Nhulunbuy,2015,10
+9,Nhulunbuy,2016,1
+9,Nhulunbuy,2017,5
+9,Nhulunbuy,2018,26
+9,Nhulunbuy,2019,20
+9,Nhulunbuy,2020,7
+9,Nhulunbuy,2021,19
+9,Nhulunbuy,2022,9
+9,Nhulunbuy,2023,4
+9,Nhulunbuy,2024,6
+9,Nhulunbuy,2025,3
+7,Outside the zones,2010,18
+7,Outside the zones,2011,27
+7,Outside the zones,2012,36
+7,Outside the zones,2013,23
+7,Outside the zones,2014,28
+7,Outside the zones,2015,21
+7,Outside the zones,2016,9
+7,Outside the zones,2017,14
+7,Outside the zones,2018,21
+7,Outside the zones,2019,29
+7,Outside the zones,2020,22
+7,Outside the zones,2021,27
+7,Outside the zones,2022,27
+7,Outside the zones,2023,23
+7,Outside the zones,2024,19
+7,Outside the zones,2025,16

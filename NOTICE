@@ -1,0 +1,16 @@
+Where NT rangers catch crocodiles. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Derived from NT Crocodile Capture Zones and Daily Count, Parks and Wildlife Commission of the Northern Territory,
+  data.nt.gov.au, Creative Commons Attribution 4.0 International. The derived tables and GeoJSON are shared under the
+  same licence (LICENSE-DATA). Please credit: "Parks and Wildlife Commission of the NT (CC BY 4.0); tables by Plotlay
+  (getplotlay.com)". Records to 27 November 2026, downloaded 28 November 2026.
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0 International. Keep this credit with them: "Plotlay (getplotlay.com). Captures and
+  zones: Parks and Wildlife Commission of the NT, CC BY 4.0. Base map: (c) OpenStreetMap contributors, ODbL, Protomaps."
+
+CODE (scripts/)
+  MIT licence (LICENSE).
+
+This is independent work using open data, not endorsed by the Northern Territory Government.
