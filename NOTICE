@@ -8,7 +8,8 @@ DATA (data/)
 
 VISUALS (visuals/)
   Creative Commons Attribution 4.0 International. Keep this credit with them: "Plotlay (getplotlay.com). Captures and
-  zones: Parks and Wildlife Commission of the NT, CC BY 4.0. Base map: (c) OpenStreetMap contributors, ODbL, Protomaps."
+  zones: Parks and Wildlife Commission of the NT, CC BY 4.0. Base map and water: (c) OpenStreetMap contributors, ODbL, Protomaps. Satellite: Digital Earth Australia,
+  (c) Commonwealth of Australia (Geoscience Australia), CC BY 4.0."
 
 CODE (scripts/)
   MIT licence (LICENSE).
