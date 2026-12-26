@@ -45,6 +45,8 @@ A further 360 were caught outside the mapped zones, and 64 have no zone in the r
 
 To rebuild: download the dataset zip from data.nt.gov.au into `raw/`, then `python3 scripts/read_zones.py raw/Wildlife_CrocCaptureZones.zip raw/zones.geojson` (it writes `raw/zones.geojson` and the simplified `raw/zones_simple.geojson`) and `python3 scripts/tables.py .`.
 
+This is Larrakia Country. We pay our respects to Larrakia Elders past and present.
+
 ## Read it carefully
 
 - Zones, not traps. The records name the zone, the creek and often the spot in words, but give no coordinates. `data/captures.csv` leaves the spot's words out.
